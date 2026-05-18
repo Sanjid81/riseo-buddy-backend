@@ -21,18 +21,53 @@ function headless_allowed_block_types($allowed_blocks, $editor_context)
 
     // List of allowed custom blocks
     $custom_blocks = array(
-        'carbon-fields/alumni-hero',
-        'carbon-fields/trusted-logos',
-        'carbon-fields/problem-cards',
-        'carbon-fields/split-highlight',
-        'carbon-fields/feature-tabs',
-        'carbon-fields/three-steps',
-        'carbon-fields/why-choose-grid',
-        'carbon-fields/pricing',
-        'carbon-fields/testimonials',
-        'carbon-fields/faq',
-        'carbon-fields/final-call-to-action',       
-      
+        // Core Riseo blocks
+        'carbon-fields/riseo-hero',
+        'carbon-fields/riseo-concept-to-launch',
+        'carbon-fields/Riseo Concept To Launch',
+        
+        'carbon-fields/riseo-featured-products',
+        'carbon-fields/Riseo Featured Products',
+        
+        'carbon-fields/riseo-collaborative-process',
+        'carbon-fields/Riseo Collaborative Process',
+        
+        'carbon-fields/riseo-testimonials',
+        'carbon-fields/Riseo Testimonials',
+        
+        'carbon-fields/riseo-final-cta',
+        'carbon-fields/Riseo Final CTA',
+        
+        'carbon-fields/riseo-products-hero',
+        'carbon-fields/Riseo Products Hero',
+        
+        'carbon-fields/riseo-product-feature-detail',
+        'carbon-fields/Riseo Product Feature Detail',
+        
+        // About Page blocks
+        'carbon-fields/riseo-about-hero',
+        'carbon-fields/Riseo About Hero',
+        
+        'carbon-fields/riseo-about-mission',
+        'carbon-fields/Riseo About Mission',
+        
+        'carbon-fields/riseo-about-story',
+        'carbon-fields/Riseo About Story',
+        
+        'carbon-fields/riseo-about-leaders',
+        'carbon-fields/Riseo About Leaders',
+        
+        'carbon-fields/riseo-about-values',
+        'carbon-fields/Riseo About Values',
+        
+        'carbon-fields/riseo-about-culture',
+        'carbon-fields/Riseo About Culture',
+        
+        // Product Details blocks
+        'carbon-fields/riseo-product-details-hero',
+        'carbon-fields/Riseo Product Details Hero',
+        'carbon-fields/riseo-product-hero',
+        'carbon-fields/Riseo Product Hero',
     );
 
     // If you want to allow some core blocks (e.g., for simple text or media), 
